@@ -1,0 +1,13 @@
+{
+  "name": "muxclash",
+  "version": "0.1.0",
+  "description": "Find Go net/http ServeMux routes that panic at startup (conflicting or invalid patterns, including ones registered only behind a flag or by a dependency's init), patterns the Go 1.21 mux treats as literal text, and r.PathValue names the route doesn't have.",
+  "author": {
+    "name": "Giulliano Macedo",
+    "url": "https://github.com/GillMacedo"
+  },
+  "homepage": "https://github.com/GillMacedo/muxclash",
+  "repository": "https://github.com/GillMacedo/muxclash",
+  "license": "MIT",
+  "keywords": ["go", "golang", "net-http", "servemux", "http-routing", "pathvalue", "static-analysis", "code-review", "ci"]
+}
